@@ -25,4 +25,15 @@ Download the zip from [Releases](../../releases) and install it from your root m
 
 ## License
 
-MIT
+Copyright (C) 2026 Henry Tryban
+
+Safe Reboot is free software: you can redistribute it and/or modify it under the terms of the [GNU
+General Public License, version 3](LICENSE). Anyone who shares this module or a version of it must
+share its full source under the same license. Versions before this license change (commit
+`4914e1c` and earlier) were released under the MIT License.
+
+### Name
+
+The license covers the code, not the Safe Reboot name. Use it only to refer to this module or in
+unmodified builds of it. If you publish a modified version, give it a different name and module ID
+so it isn't mistaken for this module.
