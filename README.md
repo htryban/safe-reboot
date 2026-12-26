@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="128" alt="Safe Reboot icon">
+
 # Safe Reboot
 
 A tiny Magisk / KernelSU / KernelSU-Next module that makes sure storage writes are flushed before you reboot.
@@ -32,8 +34,8 @@ General Public License, version 3](LICENSE). Anyone who shares this module or a 
 share its full source under the same license. Versions before this license change (commit
 `4914e1c` and earlier) were released under the MIT License.
 
-### Name
+### Name and icon
 
-The license covers the code, not the Safe Reboot name. Use it only to refer to this module or in
-unmodified builds of it. If you publish a modified version, give it a different name and module ID
-so it isn't mistaken for this module.
+The license covers the code, not the Safe Reboot name or its icon. Use them only to refer to this
+module or in unmodified builds of it. If you publish a modified version, give it a different name,
+icon and module ID so it isn't mistaken for this module.

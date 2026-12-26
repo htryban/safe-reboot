@@ -1,0 +1,6 @@
+{
+  "version": "v1.2",
+  "versionCode": 3,
+  "zipUrl": "https://github.com/htryban/safe-reboot/releases/download/v1.2/safe-reboot-v1.2.zip",
+  "changelog": "https://raw.githubusercontent.com/htryban/safe-reboot/main/changelog.md"
+}
